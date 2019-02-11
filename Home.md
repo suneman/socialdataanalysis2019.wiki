@@ -9,3 +9,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 1: Introduction](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2019/blob/master/lectures/Week1.ipynb). This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. You can also see the file here on [github](https://github.com/suneman/socialdataanalysis2019/blob/master/lectures/Week1.ipynb), but the videos won't display properly.
   - Reading: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/getting_started/10min.html#min). Just work through the examples in your own Jupyter Notebook.
+
+* [Week 2: Let the data science begin](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2019/blob/master/lectures/Week2.ipynb). Ok. So now everyone's up to speed with Python and Pandas. This week, we'll start analyzing the data that we downloaded last week. You'll learn that just calculating simple distributions (and conditional distributions) can teach you A LOT about a dataset. But that's not it. We'll also get creative with plotting GPS data. (And as a little bonus, we'll also play with some traditional dataviz examples.) So LOTS to do today. No time for reading :)
+  - Reading: No reading this week. Just fun with coding.
