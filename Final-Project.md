@@ -1,4 +1,4 @@
-This page contains information about the final project. 
+This page contains information about the final project. **Important**: This is not the final version, the deliverables will be different (and reflect this year's curriculum).
 
 ## Project Assignments Overview 
 
