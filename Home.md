@@ -15,3 +15,8 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 3: Plotting single variable data](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2019/blob/master/lectures/Week3.ipynb). This week we start with lectures - learn something about data visualization from Old Suneman's lectures. We'll also start reading independently and learn about the many different ways you can visualize just a single variable
   - Reading: *Data Analysis with Open Source Tools*. Chapter 2 (you can get the text [here](https://www.dropbox.com/s/jbxxmj9xls3mdyn/DAOST_chapter1.pdf?dl=0)). 
+
+
+* [Week 4: Whirlwind intro to machine learning](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2019/blob/master/lectures/Week3.ipynb). Today is a monster. There's no two ways about it. We will learn about machine learning in general. Then we will play with `sklearn`, then we will learn the about KNN and solve a KNN exercise. Finally we will work with decision trees and solve a decision tree exercise. Then we will rest.
+  - Reading: *Data Science from Scratch* chapter 11,12,17. (links to text in the notebook)
+  - Reading: A [fantastic visual explanation](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) of decision trees.
