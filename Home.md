@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Assignments**
 
-* [Assignment 1](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2019/blob/master/lectures/Assignment1.ipynb). This assignment is due on March 4th and 23:55 via https://peergrade.io/.
+* [Assignment 1](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2019/blob/master/assignments/Assignment1.ipynb). This assignment is due on March 4th and 23:55 via https://peergrade.io/.
 
 
 **Exercises**
