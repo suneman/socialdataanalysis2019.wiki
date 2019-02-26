@@ -5,7 +5,7 @@ One important thing is (of course) when the various assignments are due. Below i
 
 * Assignment 1
   - *Posted*: During lecture 4.
-  - *Due*: 
+  - *Due*: Monday, March 4th, 23:55.
   - *Peergrading due*: 
 * Assignment 2
   - *Posted*: During lecture 8.
