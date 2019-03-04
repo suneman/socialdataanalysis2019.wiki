@@ -24,3 +24,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 * [Week 4: Whirlwind intro to machine learning](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2019/blob/master/lectures/Week4.ipynb). Today is a monster. There's no two ways about it. A *lot* of material to get through, lots of videos, lots of reading, lots of exercises. But it will be worth it. Here's the plan. We will learn about machine learning in general. Then we will play with `sklearn`, then we will learn the about KNN and solve a KNN exercise. Finally we will work with decision trees and solve a decision tree exercise. Then we will rest.
   - Reading: *Data Science from Scratch* chapter 11,12,17. (links to text in the notebook)
   - Reading: A [fantastic visual explanation](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) of decision trees.
+
+
+* [Week 5: Observable Notebooks](https://observablehq.com/@suneman/week-5) Today the class changes gear and starts focusing on data viz. This means new technology, and a new type of notebook. 
+  - Reading: No reading today, but lots of tutorials (they're listed in [the notebook](https://observablehq.com/@suneman/week-5)) .
