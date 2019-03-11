@@ -29,5 +29,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 * [Week 5: Observable Notebooks](https://observablehq.com/@suneman/week-5). Today the class changes gear and starts focusing on data viz. This means new technology, and a new type of notebook. 
   - Reading: No reading today, but lots of tutorials (they're listed in [the notebook](https://observablehq.com/@suneman/week-5)).
 
-* [Week 6: Scatter Plots in Observable Notebooks](https://observablehq.com/@suneman/week-6). We continue working in JavaScript, this time playing around with scatterplots and a bit of interactivity. It's a relatively light load, since my sense is that we need a bit of extra space due to the change to Observable Notebooks and JavaScript.
-  - Reading: No reading today, but I wrote a long part of the Notebook on linear regression that you can safely skip. It's better to focus on the coding.
+* [Week 6: Scatter Plots in Observable Notebooks](https://observablehq.com/@suneman/week-6). We continue working in JavaScript, this time playing around with scatterplots and a bit of interactivity. There are also a couple of Sune-lectures on data viz. Don't miss those. Overall, I hope it feels like a relatively light load. My sense is that we need a bit of extra space due to the change to Observable Notebooks and JavaScript.
+  - Reading: *Data Analysis with Open Source Tools*. Chapter 3 (you can get the text [here](https://www.dropbox.com/s/dgdmmaywqkk0jzq/DAOST_chapter3.pdf?dl=0).
+  - Reading 2: I also wrote a long part of the Notebook on linear regression. But if you're feeling pressed for time, you can safely skip it and focus on the coding.
