@@ -26,5 +26,8 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading: A [fantastic visual explanation](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) of decision trees.
 
 
-* [Week 5: Observable Notebooks](https://observablehq.com/@suneman/week-5) Today the class changes gear and starts focusing on data viz. This means new technology, and a new type of notebook. 
-  - Reading: No reading today, but lots of tutorials (they're listed in [the notebook](https://observablehq.com/@suneman/week-5)) .
+* [Week 5: Observable Notebooks](https://observablehq.com/@suneman/week-5). Today the class changes gear and starts focusing on data viz. This means new technology, and a new type of notebook. 
+  - Reading: No reading today, but lots of tutorials (they're listed in [the notebook](https://observablehq.com/@suneman/week-5)).
+
+* [Week 6: Scatter Plots in Observable Notebooks](https://observablehq.com/@suneman/week-6). We continue working in JavaScript, this time playing around with scatterplots and a bit of interactivity. It's a relatively light load, since my sense is that we need a bit of extra space due to the change to Observable Notebooks and JavaScript.
+  - Reading: No reading today, but I wrote a long part of the Notebook on linear regression that you can safely skip. It's better to focus on the coding.
