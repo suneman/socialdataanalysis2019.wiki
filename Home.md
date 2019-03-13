@@ -34,4 +34,4 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading 2: I also wrote a long part of the Notebook on linear regression. But if you're feeling pressed for time, you can safely skip it and focus on the coding.
 
 * [Week 7: Scatterplots and Interactivity](https://observablehq.com/@suneman/week-7). This week we'll play more with scatterplots, but this time also get started with more interactivity (brushing).
- - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. 
+  - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. 
