@@ -20,15 +20,19 @@ For inspiration for what to do with data like this, I recommend you sit down and
 
 **2019, the year of absolute freedom**. This year, however, I'm letting you guys free to also look beyond City data and analyze at *any dataset you please*. If you don't have any ideas, go with the tried and safe city data. Lots of cool stuff to do there. But if you have something you're passionate about (like Bruce Springsteen, Vintage Candy Wrappers, or Global Warming), feel free to build a visualization around that.
 
-**Summary**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using D3 visualizations (and whichever other tools you need). So it's not just cool data viz, it's:
+**Summary of Overview**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using D3 visualizations (and whichever other tools you need). So it's not just cool data viz, it's:
 * Data analysis and understanding, then
 * Using narrative data viz to communicate what you're learned.
 
 #### Project Assignment A 
 
-The first part of the final project is a 3 minute movie, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
+The first part of the final project is an 3 minute movie, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
-* An explanation of the central idea behind your final project (which city, what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
+* An explanation of the central idea behind your final project (what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
+* A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, D3, anything.). 
+* Make sure you answer the questions
+  - What genre is it? (for *Genres*, see section 4.3 of the Segel and Heer paper)
+  - Why is that genre right for telling the story you want to communicate with the data
 * An outline on the elements you'll need to get to your goal. 
 * The implementation plan. 
 * A walk-through of your preliminary data-analysis, addressing
@@ -40,19 +44,23 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 
 (The maximum length is 3 minutes, but its OK if the movie is shorter.)
 
-> Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
+> Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) or another video hosting site (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
-Note that since Project Assignment A now requires significant data-work, you have 2 weeks to create the video presentation.
 
 #### Project Assignment B
 
-The deliverables for the Final project will be
+The deliverables for the Final project are
 
-* **A website**. The website should contain your analysis, it should tell the story about the data that you're interested in getting across. The website should not be technical, but rather aim at using visualization and explanation to get your insights across to a non-scientific reader.
-* **An explainer Notebook**. The Notebook should contain all the behind the scenes stuff, details on the dataset, why you've selected these particular visualizations, explanations of your machine learning methodology, etc. You should link to the book from the site. 
+* **An ObservableHQ Notebook** containing a narrative data story. The Observable Notebook should tell the story about the data that you're interested in getting across. Some requirements
+* It should contain interactive visualizations to let the reader explore the data that you're interested in getting across
+* Use theory we've learned in class (overview first, details on demand, etc)
+Your analysis behind the scenes can be technical and as advanced as you like, but the story itself should not be technical, but rather aim at using visualization and explanation to get your data driven insights across to a non-scientific reader.
 
-The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper.
+
+* **An explainer IPython Notebook**. The Notebook should contain all the behind the scenes data-analysis stuff, details on the dataset, why you've selected these particular visualizations, explanations  methodology, etc. 
+
+The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) using JavaScript, D3, and ObservableHQ. So it is a way for you to present your work in a way that everyone can understand it (like something you could show your parents).
 
 ##### More about the website
 
