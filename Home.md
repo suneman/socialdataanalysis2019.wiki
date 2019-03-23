@@ -35,3 +35,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 7: Scatterplots and Interactivity](https://observablehq.com/@suneman/week-7). This week we'll play more with scatterplots and use this to get started with more interactivity (brushing). In terms of theory, we'll wrap up the videos and start work on our final topic: *Narrative Visualization*.
   - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. 
+
+* [Week 8: Observable and Geodata](). In IPython, we used Folium for plotting geodata. In Observable the approach to geographical info is a bit different. So we will explore. And also keep reading about Narrative Data Viz.
+  - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 4-5 (the rest). 
