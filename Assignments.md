@@ -12,7 +12,7 @@ One important thing is (of course) when the various assignments are due. Below i
   - *Due*: 
   - *Peergrading due*: 
 
-## Assignment 1 & 2
+## Assignments
 
 The lectures in this class run over 8 weeks. Each week, we will post a number of **exercises**. After a set of lectures, we will post an **assignment**. The assignment is a subset of the _exercises_. This means that, _if you solve the exercises each week, the assignments will be easy_. Since Assignments 1 and 2 will be written reports (an IPython notebook, website), summarizing the work contained in exercises preceding it. 
 
@@ -24,7 +24,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * All group members should be familiar with every aspect of the assignment. That means, that you can split up the writing, etc, but everyone in the group should be able to solve every exercise. If there's an exercise that you can't solve, talk to your fellow group members, the professor, or one of the TAs about how it's done ... otherwise, you will be missing out.
 * It is possible to have fewer than 3 group members, but we judge all reports the same, so being 3 in a group decreases the amount of writing you have to do.
 
-### Formalia regarding assignment 1
+### Formalia regarding Assignment 1
 
 _We will be grading your .ipynb file, it should be uploaded via [http://peergrade.io/](http://peergrade.io/)_
 
@@ -36,6 +36,23 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 > 
 > double check that your file renders correctly once you've uploaded it to [http://peergrade.io/](http://peergrade.io/) (you will be able to do this as part of the upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
 > 
+
+* Remember that the Notebook should be anonymous, so don't include your name and student ID.
+* To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
+* Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
+* Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
+* Do not solve all exercises in a single code cell. Split your code according to the questions
+* The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc)
+* Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, use `%matplotlib inline`, etc.
+* Make sure that you use references when they're needed and follow academic standards.
+* Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
+
+### Formalia regarding Assignment 2
+
+
+_We will be grading your ObservableHQ page file, so just give it a memorable name and put the link on [http://peergrade.io/](http://peergrade.io/)_
+
+* **Time-stamp**: Since you're just sharing a link, you could (in principle) keep working after handing in. **Note, however, that ObservableHQ pages have a versioning time-stamp**, when grading we will look at the timestamp and be very critical if that timestamp is more than a few minutes after the official hand-in time.
 
 * Remember that the Notebook should be anonymous, so don't include your name and student ID.
 * To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
