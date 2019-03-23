@@ -52,8 +52,9 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 
 _We will be grading your ObservableHQ page file, so just give it a memorable name and put the link on [http://peergrade.io/](http://peergrade.io/)_
 
-* **Time-stamp**: Since you're just sharing a link, you could (in principle) keep working after handing in. **Note, however, that ObservableHQ pages have a versioning time-stamp**, when grading we will look at the timestamp and be very critical if that timestamp is more than a few minutes after the official hand-in time.
+> **Time-stamp**: Since you're just sharing a link, you could (in principle) keep working after handing in. **Note, however, that ObservableHQ pages have a versioning time-stamp**, when grading we will look at the timestamp and be very critical if that timestamp is more than a few minutes after the official hand-in time.
 
+As with assignment 1, keep in mind
 * Remember that the Notebook should be anonymous, so don't include your name and student ID.
 * To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
 * Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
