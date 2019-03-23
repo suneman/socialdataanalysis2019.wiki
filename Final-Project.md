@@ -52,50 +52,59 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 
 The deliverables for the Final project are
 
-* **An ObservableHQ Notebook** containing a narrative data story. The Observable Notebook should tell the story about the data that you're interested in getting across. Some requirements
+**An ObservableHQ Notebook** containing a narrative data story. The Observable Notebook should tell the story about the data that you're interested in getting across. Some requirements
   * It should contain interactive visualizations to let the reader explore the data that you're interested in getting across
   * Use theory we've learned in class (overview first, details on demand, etc)
 
 Your analysis behind the scenes can be technical and as advanced as you like, but the story itself should not be technical, but rather aim at using visualization and explanation to get your data driven insights across to a non-scientific reader.
 
 
-* **An explainer IPython Notebook**. The Notebook should contain all the behind the scenes data-analysis stuff, details on the dataset, why you've selected these particular visualizations, explanations  methodology, etc. 
+**An explainer IPython Notebook**. The Notebook should contain all the behind the scenes data-analysis stuff, details on the dataset, why you've selected these particular visualizations, explanations  methodology, etc. 
 
 The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) using JavaScript, D3, and ObservableHQ. So it is a way for you to present your work in a way that everyone can understand it (like something you could show your parents).
 
-##### More about the website
+##### More about the Observable Notebook
 
-The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the _Explainer Notebook_ (the purpose of the notebook is to provide additional details for interested readers). Here are some requirements
+The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The Observable Notebook should be self-contained and tell the story without the need for the _IPython Explainer Notebook_ (the purpose of the notebook is to provide additional details for interested readers). Here are some requirements
 
-* The page should say clearly what the dataset is and give the reader some idea of its most important properties.
-* The page must contain (at least one) D3 visualization (and not the barchart/scatter plot from the book - consider something interesting from Chapter 11-12 or [this official page of cool examples](https://github.com/mbostock/d3/wiki/Gallery)). Interactive visualizations that allows users to explore the data are better! Other visualizations (plots from python, etc) can, of course, also be included.
-* Somewhere in your analysis, you must use least 2 out of the machine learning methods we've covered in class (standard linear regression doesn't count). It is OK to use other machine learning methods as well (or instead).
+* The data viz page should say clearly what the dataset is and give the reader some idea of its most important properties.
+* The data viz page must contain something beyond the stuff we've done in the lectures, check out [this official page of cool examples](https://github.com/mbostock/d3/wiki/Gallery)). 
+* Interactive visualizations that allows users to explore the data are required! Other visualizations (plots from python, etc) can also be included.
 * There should be download options for data sets (so the user can play around).
-* You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the [nbviewer](http://nbviewer.jupyter.org/).
+* You must link to the _IPython Explainer Notebook_ (more details below) that explains the details of your analysis. You can achieve this with a link to an IPython notebook displaying on the [nbviewer](http://nbviewer.jupyter.org/).
 
-For hosting, I recommend you use whatever you've already set up during the exercises.
+
 
 ##### More on the explainer notebook
 
-The notebook should contain your analysis and code. Please structure it into the following 5 sections
+The notebook should contain your analysis and code. Please structure it into the following sections
 
-1. Motivation 
+1. **Motivation**. 
   - What is your dataset? 
   - Why did you choose this/these particular dataset(s)? 
   - What was your goal for the end user's experience? 
-2. Basic stats. Let's understand the dataset better
+2. **Basic stats**. Let's understand the dataset better
   - Write about your choices in data cleaning and preprocessing
-  - Write a short section that discusses the dataset stats (here you can recycle the work you did for Project Assignment A)
-3. Theory. Which theoretical tools did you use? 
-  - Describe which machine learning tools you use and why the tools you've chosen are right for the problem you're solving. 
-  - Talk about your model selection. How did you split the data in to test/training. Did you use cross validation?
-  - Explain the model performance. How did you measure it? Are your results what you expected?
-4. Visualizations
+  - Write a short section that discusses the dataset stats, containing key points/plots from your exploratory data analysis.
+3. **Data Analysis**
+  - Describe your data analysis and explain what you've learned about the dataset. 
+  - If relevant, talk about your machine-learning.
+4. **Genre**. Which genre of data story did you use?
+  - Which tools did you use from each of the 3 categories of *Visual Narrative* (Figure 7 in Segal and Heer). Why?
+  - Which tools did you use from each of the 3 categories of *Narrative Structure* (Figure 7 in Segal and Heer). Why?
+5. **Visualizations**.
   - Explain the visualizations you've chosen. 
   - Why are they right for the story you want to tell?
-5. Discussion. Think critically about your creation 
+6. **Discussion**. Think critically about your creation 
   - What went well?, 
   - What is still missing? What could be improved?, Why? 
+7. **Contributions**. Who did what?
+  - You should write (just briefly) which group member was the main responsible for which elements of the assignment. (I want you guys to understand every part of the assignment, but usually there is someone who took lead role on certain portions of the work. That's what you should explain). 
+  - It is **not** OK simply to write "All group members contributed equally".
 
 Some additional notes:
 * Make sure that you use references when they're needed and follow academic standards.
+
+> Handing in the assignment: Simply upload the link to your Observable Notebook to [peergrade](http://peergrade.io/). 
+>  * As in Assignment 2, we do look at the time-stamps and penalize files that have been altered after hand-in date & time).
+>  * The you should link to your explainer IPython notebook from the Observable Notebook. (please place it on GitHub so we have a timestamp for that one as well).
