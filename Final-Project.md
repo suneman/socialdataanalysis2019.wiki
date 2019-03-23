@@ -1,23 +1,28 @@
 This page contains information about the final project. 
 
-**Important**: *This is not the final version, the deliverables will be different (and reflect this year's curriculum).*
 
 ## Project Assignments Overview 
 
-The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We will be working with Open City Data. Here are some examples.
+The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset.  In particular, we'll be **building a narrative visualization**, as defined in the Segel and Heer paper [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), which will live inside an Observable Notebook (more on the details below, first the overview).
 
-* [New York City](https://nycopendata.socrata.com)
-* [San Francisco](https://data.sfgov.org)
-* [Copenhagen](http://data.kk.dk)
-* [Melbourne](https://data.melbourne.vic.gov.au)
-* [Helsinki](http://www.hri.fi/en/)
+Previously, I've limited the projects to be about **city data**, and I still think that's a great choice of data source to work on. Check out the dataset below. 
+
+* New York City https://nycopendata.socrata.com
+* San Francisco https://data.sfgov.org
+* Copenhagen http://data.kk.dk. Better https://portal.opendata.dk
+* Melbourne https://data.melbourne.vic.gov.au
+* Helsinki http://www.hri.fi/en/
 * And there are many more awesome data sets out there.
 
-So what can you do with Open Data? For inspiration, I recommend you sit down and listen to a podcast to get in the right mindset. It's an interview with Ben Wellington, the author of the site http://iquantny.tumblr.com/ (it's a super cool blog, so remember to scroll down to check out some of the many projects Ben has worked on).
+For inspiration for what to do with data like this, I recommend you sit down and listen to a podcast to get in the right mindset. It's an interview with Ben Wellington, the author of the site http://iquantny.tumblr.com/ (it's a super cool blog, so remember to scroll through that page to check out some of the many projects Ben has worked on).
 
-> Check out [**this podcast**](http://datastori.es/66-iquantnyc/) for inspiration. It's 40 minutes, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
+> Check out [**this podcast**](http://datastori.es/66-iquantnyc/) for inspiration. It's a 40 minute listen, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
-**Summary**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using D3 visualizations (and whichever other tools you need).
+** 2019, the year of absolute freedom**. This I'm letting you guys free to also look beyond City data and analyze at *any dataset you please*. If you don't have any ideas, go with the tried and safe city data. Lots of cool stuff to do there. But if you have something you're passionate about (like Bruce Springsteen, Vintage Candy Wrappers, or Global Warming), feel free to build a visualization around that.
+
+**Summary**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using D3 visualizations (and whichever other tools you need). So it's not just cool data viz, it's:
+* Data analysis and understanding, then
+* Using narrative data viz to communicate what you're learned.
 
 #### Project Assignment A 
 
