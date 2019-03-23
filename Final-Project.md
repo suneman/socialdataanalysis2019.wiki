@@ -5,7 +5,7 @@ This page contains information about the final project.
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset.  In particular, we'll be **building a narrative visualization**, as defined in the Segel and Heer paper [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), which will live inside an Observable Notebook (more on the details below, first the overview).
 
-Previously, I've limited the projects to be about **city data**, and I still think that's a great choice of data source to work on. Check out the datasets below. 
+Previously, I've limited the projects to be about **city data**, and I still think that's a great choice of data source to work on. Check out some city datasets below. 
 
 * New York City https://nycopendata.socrata.com
 * San Francisco https://data.sfgov.org
@@ -53,8 +53,8 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 The deliverables for the Final project are
 
 * **An ObservableHQ Notebook** containing a narrative data story. The Observable Notebook should tell the story about the data that you're interested in getting across. Some requirements
-* It should contain interactive visualizations to let the reader explore the data that you're interested in getting across
-* Use theory we've learned in class (overview first, details on demand, etc)
+  * It should contain interactive visualizations to let the reader explore the data that you're interested in getting across
+  * Use theory we've learned in class (overview first, details on demand, etc)
 Your analysis behind the scenes can be technical and as advanced as you like, but the story itself should not be technical, but rather aim at using visualization and explanation to get your data driven insights across to a non-scientific reader.
 
 
