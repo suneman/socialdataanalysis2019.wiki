@@ -6,11 +6,11 @@ One important thing is (of course) when the various assignments are due. Below i
 * Assignment 1
   - *Posted*: During lecture 4.
   - *Due*: Monday, March 4th, 23:55.
-  - *Peergrading due*: 
+  - *Peergrading due*: A week later
 * Assignment 2
   - *Posted*: During lecture 8.
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: Monday, April 1st, 23:55
+  - *Peergrading due*: A week later
 
 ## Assignments
 
@@ -49,18 +49,16 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 
 ### Formalia regarding Assignment 2
 
-
 _We will be grading your ObservableHQ page file, so just give it a memorable name and put the link on [http://peergrade.io/](http://peergrade.io/)_
 
-> **Time-stamp**: Since you're just sharing a link, you could (in principle) keep working after handing in. **Note, however, that ObservableHQ pages have a versioning time-stamp**, when grading we will look at the timestamp and be very critical if that timestamp is more than a few minutes after the official hand-in time.
+> **Time-stamp**: Since you're just sharing a link, you could (in principle) keep working after handing in. 
+>
+> **Note, however, that ObservableHQ pages have a versioning time-stamp**, when grading we will look at the timestamp and be very critical if that timestamp is more than a few minutes after the official hand-in time.
 
-As with assignment 1, keep in mind
-* Remember that the Notebook should be anonymous, so don't include your name and student ID.
+As with Assignment 1, keep in mind
 * To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
 * Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
-* Do not solve all exercises in a single code cell. Split your code according to the questions
-* The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc)
-* Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, use `%matplotlib inline`, etc.
+* Format your plots properly. Axes must be labeled if appropriate, make sure there's text explaining the figures
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
