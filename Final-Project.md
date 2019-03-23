@@ -101,10 +101,8 @@ The notebook should contain your analysis and code. Please structure it into the
 7. **Contributions**. Who did what?
   - You should write (just briefly) which group member was the main responsible for which elements of the assignment. (I want you guys to understand every part of the assignment, but usually there is someone who took lead role on certain portions of the work. That's what you should explain). 
   - It is **not** OK simply to write "All group members contributed equally".
-
-Some additional notes:
 * Make sure that you use references when they're needed and follow academic standards.
 
-> Handing in the assignment: Simply upload the link to your Observable Notebook to [peergrade](http://peergrade.io/). 
+> **Handing in the assignment**: Simply upload the link to your Observable Notebook to [peergrade](http://peergrade.io/). 
 >  * As in Assignment 2, we do look at the time-stamps and penalize files that have been altered after hand-in date & time).
 >  * The you should link to your explainer IPython notebook from the Observable Notebook. (please place it on GitHub so we have a timestamp for that one as well).
