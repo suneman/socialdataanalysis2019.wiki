@@ -16,7 +16,7 @@ Previously, I've limited the projects to be about **city data**, and I still thi
 
 For inspiration for what to do with data like this, I recommend you sit down and listen to a podcast to get in the right mindset. It's an interview with Ben Wellington, the author of the site http://iquantny.tumblr.com/ (it's a super cool blog, so remember to scroll through that page to check out some of the many projects Ben has worked on).
 
-*Check out* [**this podcast**](http://datastori.es/66-iquantnyc/) for inspiration. It's a 40 minute listen, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
+**Check out [**this podcast**](http://datastori.es/66-iquantnyc/) for inspiration**. It's a 40 minute listen, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
 **2019, the year of absolute freedom**. This year, however, I'm letting you guys free to also look beyond City data and analyze *any dataset you please*. If you don't have any ideas, go with the tried and safe city data. Lots of cool stuff to do there. But if you have something you're passionate about (like Bruce Springsteen, Vintage Candy Wrappers, or Global Warming), feel free to build a visualization around that.
 
